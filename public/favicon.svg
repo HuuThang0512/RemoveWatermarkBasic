@@ -1,0 +1,16 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Gradient Background (brand-500) -->
+  <rect width="256" height="256" rx="64" fill="url(#paint0_linear)"/>
+  
+  <!-- Sparkles Icon (center) -->
+  <path d="M128 42L144 100L202 116L144 132L128 190L112 132L54 116L112 100L128 42Z" fill="white"/>
+  <path d="M196 32L204 60L232 68L204 76L196 104L188 76L160 68L188 60L196 32Z" fill="white"/>
+  <path d="M52 176L58 200L82 206L58 212L52 236L46 212L22 206L46 200L52 176Z" fill="white"/>
+  
+  <defs>
+    <linearGradient id="paint0_linear" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22C55E"/> <!-- brand-500 -->
+      <stop offset="1" stop-color="#15803D"/> <!-- brand-700 -->
+    </linearGradient>
+  </defs>
+</svg>
