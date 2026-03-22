@@ -1,0 +1,8 @@
+{
+  "name": "AI Watermark Remover",
+  "description": "Professional tool to remove watermarks from images and videos using AI-powered inpainting and smart masking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
